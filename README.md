@@ -1,4 +1,32 @@
-# weather-app
+# Weather App
+
+A responsive Vue.js weather application that displays current, hourly, and 3‑day forecasts using the WeatherAPI.  
+Includes dynamic background images, Chart.js visualizations, and local storage for saved locations.
+
+## Technologies
+- Vue 3 + Vite
+- Chart.js + vue‑chartjs
+- WeatherAPI
+- GitHub Pages
+
+## Setup
+1. Clone the repository  
+   `git clone https://github.com/<your-username>/weather-app.git`
+2. Install dependencies  
+   `npm install`
+3. Run locally  
+   `npm run dev`
+4. Build for production  
+   `npm run build`
+
+## Deployment
+Hosted on GitHub Pages:  
+[https://<your-username>.github.io/weather-app/](https://<your-username>.github.io/weather-app/)
+
+## Image Credits
+Photos from Storyboard That – Photos for Class (https://www.storyboardthat.com/photos/)
+
+# weather-app continued
 
 This template should help get you started developing with Vue 3 in Vite.
 
