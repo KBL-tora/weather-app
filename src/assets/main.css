@@ -1,0 +1,101 @@
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 2rem;
+  }
+}
+
+/* Background classes for weather conditions */
+.clear-bg {
+  background-image: url('./clear-sky.jpg');
+  background-size: contain; /* smaller than cover */
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+.rain-bg {
+  background-image: url('./rainy-day.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+.default-bg {
+  background-image: url('./cold-cold.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+.warm-bg {
+  background-image: url('./warm-day.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+.night-bg {
+  background-image: url('./night-sky.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+.app-wrapper {
+  position: relative;
+  max-width: 1280px;
+  margin: auto;
+  padding: 2rem;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+/* Overlay effect for background images */
+.app-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.4); /* soft white tint */
+  backdrop-filter: blur(2px); /* slight blur for elegance */
+  z-index: 0;
+}
+
+/* Ensure content sits above overlay */
+.app-wrapper > * {
+  position: relative;
+  z-index: 1;
+}
